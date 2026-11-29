@@ -215,7 +215,7 @@ server.registerTool(
       "Search Reddit by keyword inside chosen subreddits, or across all of Reddit with the caller's own Serper or Brave search key; read the newest posts of subreddits; or read thread URLs with their comments. Returns one flat row per post (title, text, author, subreddit, publish date, score, comment count, post link, outbound link, the search term it matched, and data_route, the source of the row) and, when asked, one row per comment, plus one free summary row per query. Since 2026-11-12 Reddit is read through Arctic Shift, a free public archive of Reddit that needs a subreddit for searches, plus Reddit's public embed page for current score and comment count; Reddit ended RSS on 2026-11-13. reddit_route picks the main route (arctic_shift, search_key, or both) and the other route takes over when the main one fails. A search with no subreddit and no search key returns one free row that says what to add. No Reddit login. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN and is billed per post and comment row; a blocked run charges only the start fee.",
     annotations: {
       title: "Search Reddit posts and comments",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
