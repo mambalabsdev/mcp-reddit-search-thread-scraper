@@ -1,5 +1,7 @@
 # Reddit Search and Thread Scraper MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-reddit-search-thread-scraper/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-reddit-search-thread-scraper)
+
 [![npm version](https://img.shields.io/npm/v/@mambalabsdev/mcp-reddit-search-thread-scraper)](https://www.npmjs.com/package/@mambalabsdev/mcp-reddit-search-thread-scraper) [![license](https://img.shields.io/github/license/mambalabsdev/mcp-reddit-search-thread-scraper)](https://github.com/mambalabsdev/mcp-reddit-search-thread-scraper/blob/main/LICENSE)
 
 An MCP server for the Mamba Labs Reddit Search and Thread Scraper actor on Apify. Search Reddit by keyword, read subreddits, or read threads with their comments, and get one flat row per post and comment.
