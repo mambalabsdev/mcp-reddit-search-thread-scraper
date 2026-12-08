@@ -1,0 +1,25 @@
+{
+  "name": "mcp-reddit-search-thread-scraper",
+  "version": "1.1.1",
+  "description": "MCP server for Reddit Search and Thread Scraper. Reddit posts and comments by keyword, subreddit, or thread URL. Arctic Shift archive plus your own Serper or Brave key for search across all of Reddit. No Reddit login. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-reddit-search-thread-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-reddit-search-thread-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
