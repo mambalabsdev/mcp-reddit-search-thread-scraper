@@ -1,0 +1,46 @@
+{
+  "name": "mamba-reddit-search-thread-scraper",
+  "displayName": "Reddit Search and Thread Scraper",
+  "version": "1.1.1",
+  "description": "MCP server for Reddit Search and Thread Scraper. Reddit posts and comments by keyword, subreddit, or thread URL. Arctic Shift archive plus your own Serper or Brave key for search across all of Reddit. No Reddit login. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/reddit-search-thread-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-reddit-search-thread-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "reddit",
+    "reddit-scraper",
+    "social-listening",
+    "subreddit"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/reddit-search-thread-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-reddit-search-thread-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-reddit-search-thread-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-reddit-search-thread-scraper@1.1.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
