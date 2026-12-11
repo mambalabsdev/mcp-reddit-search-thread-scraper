@@ -148,6 +148,8 @@ Summary rows, refused input, a query no route could answer, search results witho
 
 ## Version notes
 
+**11 December 2026.** Matches actor build 0.2.23. Output: post and comment rows add `intent_flag` and `intent_terms_matched`, which mark text that asks for a recommendation, an alternative, or a tool. Inputs and charges: unchanged.
+
 **1.1.0, 12 November 2026.** Matches actor version 0.2. Tool inputs: adds `reddit_route`, `search_provider`, `search_api_key`, and `read_current_state`; every earlier input still works. Output: rows add `score`, `comment_count`, `removal_state`, `data_route`, `embed_checked`, and `route_note`. Charges: unchanged.
 
 **1.0.0.** First release.
