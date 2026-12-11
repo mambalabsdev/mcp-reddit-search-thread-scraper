@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Reddit Search and Thread Scraper actor on Apify. Search Reddit by keyword, read subreddits, or read threads with their comments, and get one flat row per post and comment.
 
+![Reddit Search and Thread Scraper output sample](docs/screenshots/reddit-search-thread-scraper.png)
+
 > **Status, 12 November 2026**
 >
 > **Working:** keyword search inside subreddits, subreddit reads, and thread URLs with comments, through Arctic Shift, a free public archive of Reddit. Keyword search across all of Reddit works with your own Serper or Brave search key. Each post's current title, score, and comment count are read from Reddit's public embed page.
